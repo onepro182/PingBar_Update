@@ -1,4 +1,6 @@
-<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#000000">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black">
+<link rel="manifest" href="./manifest.json"><link rel="apple-touch-icon" href="./icon-192.png">
 <title>PingBar Drop</title><style>
 body{margin:0;background:#000;color:#fff;font:16px/1.45 -apple-system,'Segoe UI',Roboto,sans-serif;padding:24px;max-width:520px}
 h1{font-size:22px;margin:0 0 4px}p.sub{color:#8e8e93;margin:0 0 20px;font-size:14px}
@@ -18,4 +20,13 @@ ${lt}`;rt.test(Re)&&(Ge(X),X=setTimeout(z,Iu),ot(X))},De=()=>{h.iceGatheringStat
 @noble/secp256k1/index.js:
   (*! noble-secp256k1 - MIT License (c) 2019 Paul Miller (paulmillr.com) *)
 */
+</script><script>
+// installable on the hosted (far-away) road: offline shell + a kind word when there is no code
+if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('./sw.js').catch(() => {});
+if (!location.hash.slice(1)) {
+  var d = document.createElement('div');
+  d.style.cssText = 'position:fixed;inset:0;background:#000;color:#fff;display:grid;place-items:center;padding:24px;text-align:center;z-index:99';
+  d.innerHTML = '<div><h1 style="font-size:20px;margin:0 0 8px">PingBar Drop</h1><p style="color:#8e8e93;font-size:14px;max-width:300px;margin:0">Ouvre PingBar sur ton PC, va dans la lade, touche « Téléphone » et scanne le nouveau code. Un code marche une heure.</p></div>';
+  document.body.appendChild(d);
+}
 </script></body></html>
